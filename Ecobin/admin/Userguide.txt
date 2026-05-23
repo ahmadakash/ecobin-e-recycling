@@ -1,0 +1,35 @@
+User Guide (How It Works)
+Section 1: Passing the Security Wall
+When launched, the application initiates the EcoBin Admin Secure Entry Panel layout.
+
+Input your authenticated administrative login credentials. (Default profile: Email: admin@ecobin.com / Password: admin123).
+
+Click LOGIN. If valid, the login layout frame safely calls window.destroy(), instantly transitioning to the master configuration workspace panel.
+
+Section 2: Navigating the Administrative Sidebar Panels
+Use the sidebar choices on the left panel to toggle through your active administration tabs seamlessly:
+
+🏠 Home: A clean operations interface displaying information on compliance and application layouts.
+
+👤 Users: Compiles a real-time list of all consumers using the ecosystem platform.
+
+♻️ Recyclers: Renders worker details tracking names, profile emails, telephone data, and active personnel operational status states.
+
+📦 Requests: Lists all scheduled collections. To administrative remove any faulty or spam entry, highlight a specific row inside the view grid layout and press the corresponding Delete command option.
+
+📌 Appoint Recycler: Displays an onboarding input form card. Provide an operator name, registration email, login pass key, and phone number, and click Add Recycler to commit the record to your operational tables.
+
+✅ Completed Work: Launches an advanced analytics panel that groups transactional counts dynamically, helping supervisors quickly audit productivity data.
+
+🛡 Support & Troubleshooting
+Issue: mysql.connector.errors.ProgrammingError: (1049, "Unknown database 'ecobin'")
+
+Resolution: Your database engine has not been instantiated yet. Copy the complete initialization script found inside our Database Schema Setup panel into your workbench engine console and run it.
+
+Issue: App triggers an immediate connection alert failure upon starting up.
+
+Resolution: The server connection properties are failing. Inspect lines 4-9 inside db.py to make sure your local user account names and instance secret passwords line up perfectly with your computer's parameters.
+
+Issue: "Invalid Credentials" dialog error pops up even with correct passwords entered.
+
+Resolution: Make sure you successfully committed the initial administrative configuration profile query parameters (INSERT INTO admins...) into your active tables before launching.

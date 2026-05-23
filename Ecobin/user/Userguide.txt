@@ -1,0 +1,47 @@
+User Guide (How to Use)
+Phase 1: Creating an Account & Accessing the Platform
+When launched, the program defaults to the User Login card block.
+
+Click the interactive link text at the bottom: "New here? Create an account".
+
+Fill out all text fields (Full Name, Email, Password, Phone, Address) and press Sign Up. Click Back to Login upon success.
+
+Enter your authenticated email and password to log in.
+
+Phase 2: Navigating through the EcoBin Hub
+Upon valid entry verification, an interactive Welcome Screen provides an educational overview outlining the environmental values of the platform.
+
+Use the dark blue left sidebar pane choices to toggle active view panes:
+
+📊 Dashboard: Displays your personalized historic list of disposal records.
+
+➕ New Request: Launches the collection request interface.
+
+🚪 Logout: Instantly wipes security cache state data and reverts back to the core landing login card page safely.
+
+Phase 3: Booking a Pick-up Service
+Click New Request on the navigation menu bar.
+
+Select your targeted recycling item class type using the drop-down (e.g., Electronic).
+
+Fill out the physical location street address details within the Pickup Address prompt.
+
+Specify structural counts or qualitative comments inside the Description space.
+
+Click Submit Request. The records auto-commit to the database. The system automatically redirects you to your active Dashboard to confirm your updated list.
+
+🛡 Support & Troubleshooting
+
+Common Roadblocks & Resolutions
+
+Issue: ModuleNotFoundError: No module named 'mysql'
+
+Fix: Run pip install mysql-connector-python inside your command line window terminal. Ensure you are targeting the same active global environment system path where Python runs execution commands.
+
+Issue: tk.messagebox.showerror -> Connection Failed: 1045 (28000): Access denied for user...
+
+Fix: Your connection password or username inside db.py is incorrect. Adjust the credentials inside the get_connection() function block to match your server configuration.
+
+Issue: Treeview window headers look completely blank or missing rows.
+
+Fix: Ensure that the waste_requests table exists inside your database server engine instance and that user entries haven't been manually cleared outside standard application tools.

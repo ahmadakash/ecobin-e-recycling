@@ -1,0 +1,36 @@
+User Guide (How It Works)
+Phase 1: Authentication Phase
+Upon execution launch, users are greeted with the structural EcoBin Recycler Secure Login Panel.
+
+Input your authenticated corporate operator credentials (e.g., Default Test Profile: User: recycler@ecobin.com / Password: admin123).
+
+Upon clicking LOGIN, access authorization is verified through database queries. If valid, the runtime instances destroy the login view and generate the workspace frame layout.
+
+Phase 2: Operations Console Home Grid
+🏠 Home Navigation: Displays a clean welcome screen detailing immediate compliance rules and layout controls to help onboard new platform operators.
+
+📦 Dashboard View: Queries the operational transaction tables for active requests.
+
+Viewing Details: Click any single data row inside the dashboard grid. The contextual event listener fires immediately, populating detailed data into the information card panel.
+
+Completing Tasks: Select an row line item inside your view panel and choose Mark as Completed. The program records your processing signature string parameters, updates the status flag column parameter array instantly to collected, records timestamps, and auto-refreshes lists cleanly.
+
+Phase 3: Reviewing Completed Logs
+Select the ✅ Completed sidebar shortcut trigger command.
+
+The app queries the relational records for entries that match your specific identification token and display a log of historical items cleared by you.
+
+Click 🚪 Logout when your work shift is over to close out your connection session safely.
+
+🛡 Support & Troubleshooting
+Issue: mysql.connector.errors.ProgrammingError: (1146, "Table 'ecobin.recyclers' doesn't exist")
+
+Resolution: This occurs if you haven't deployed the database schema script yet. Run the complete SQL initialization code script from our Database Schema Setup section inside your workbench workspace client.
+
+Issue: The system triggers an immediate database connection alert dialog pop-up block error on application boot.
+
+Resolution: Your database engine instance is offline, or the configuration properties parameters inside db.py are mismatched. Confirm your local server port properties status, match passwords parameter settings, and run verification tools.
+
+Issue: Custom lists and history grids show up as blank arrays.
+
+Resolution: The view layers automatically screen for entry tags that match active task processing metrics. If the database tables are completely clean of transactions, launch request_panel.py directly or insert sample records manually inside your table grids to generate task targets for testing.
